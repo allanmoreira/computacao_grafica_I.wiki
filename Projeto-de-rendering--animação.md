@@ -1,1 +1,0 @@
-# Projeto de rendering/animação
