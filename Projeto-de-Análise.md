@@ -1,4 +1,2 @@
 ### **Descrição**
 O projeto de análise visa ler pelo menos 4 vídeos do Dataset disponível no [Google Drive](https://drive.google.com/drive/folders/0BwtI7QtKyhnCNEtNZnN3TDdJWGc). Os arquivos a serem usados são: Paths_D.txt e contém as posições de cada pessoa acompanhada no vídeo no formato (x,y,tempo). A coordenada (0,0) no mundo encontra-se no canto superior-esquerdo. Bem no início do arquivo Paths_D.txt, o dado entre [,] indica o número de pixels que equivale a um metro, quando da conversão de coordenadas de imagens para mundo. O requisito mínimo do projeto é que o protótipo desenvolvido encontre pelo menos TRÊS eventos no vídeo e seja testado em pelos menos 4 vídeos. Um evento é uma ação alto nível capaz de ser identificada como por exemplo aproximação, afastamento, Split, grupo e etc. O protótipo pode ser implementado em qualquer linguagem e deve possuir uma simples visualização.
-
-### **Relatório de Análise**
