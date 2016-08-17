@@ -1,5 +1,5 @@
 # Computação Gráfica I
 
-![My Unicorn](http://imgur.com/hKue7u5)
+[Imgur](http://i.imgur.com/hKue7u5.jpg)
 
 
