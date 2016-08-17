@@ -6,7 +6,7 @@ Esta página tem como objetivo a divulgação dos projetos e trabalhos da cadeir
 ## Projetos
 
 * **Trabalho I**
- * [Projeto de Análise](/d3/d3/blob/master/API.md)
+ * [Projeto de Análise](/allanmoreira/computacao_grafica_I/wiki/Projeto-de-Análise)
  * [Projeto de rendering/animação](/d3/d3/blob/master/CHANGES.md)
 * [Gallery](/d3/d3/wiki/Gallery)
 * [Examples](http://bl.ocks.org/mbostock)
