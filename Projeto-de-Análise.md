@@ -19,6 +19,8 @@ Primeiramente, se define as distâncias do estudo convertendo as mesmas da medid
 
 Após, calcula-se a distância entre dois pontos utilizando-se do teorema de Pitágoras e, a partir dessa distância, se avalia qual o tipo de relacionamento que cada pessoa tem entre os demais. De acordo com esse tipo de relacionamento, cada coordenada é pintada de uma cor, sendo vermelho para distância íntima, amarelo para pessoal, azul para social e verde para pública. Cada coordenada possui também um label informando o tipo de distância do ponto mais próximo.
 
+É importante salientar que para cada coordenada de uma pessoa, a mesma é comparada com todas as outras existentes no mesmo tempo. Ou seja, é realizado o cálculo de distância de cada coordenada para as demais, avaliando-se a relação que a mesma tem com todas as demais. Mas a coordenada só recebe a cor da menor distância entre todos as N coordenadas possíveis.
+
 ### **Visualização do Funcionamento do Algoritmo**
 O resultado da análise, visualmente, ficou como segue:
 
@@ -35,8 +37,7 @@ O resultado da análise, visualmente, ficou como segue:
 ![Imgur](http://i.imgur.com/quTqzsR.gif)
 
 ### **Relatório de Análise**
-Ao analisar dados de filmagens no Brasil, Turquia, França e China, chegou-se aos seguintes dados:
-XXX
+Ao analisar os dados de filmagens no Brasil, Turquia, França e China, foi comparado a proporcionalidade do mesmo evento de aproximação em relação aos outros países. E chegou-se aos resultados, conforme os gráfico a seguir:
 
 ##### Distância Íntima
 ![Imgur](http://i.imgur.com/TDRJpcJ.png)
