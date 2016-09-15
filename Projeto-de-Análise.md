@@ -38,4 +38,12 @@ O resultado da análise, visualmente, ficou como segue:
 Ao analisar dados de filmagens no Brasil, Turquia, França e China, chegou-se aos seguintes dados:
 XXX
 
+##### Distância Íntima
+![Imgur](http://i.imgur.com/TDRJpcJ.png)
+
+##### Distância Pessoal
+![Imgur](http://i.imgur.com/hsKN0Sw.png)
+
+##### Distância Social
+![Imgur](http://i.imgur.com/ak0isWk.png)
 Percebeu-se, então, que no país x , as pessoas mantém a distância x com maior frequência
