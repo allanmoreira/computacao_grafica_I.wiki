@@ -19,7 +19,7 @@ Primeiramente, se define as distâncias do estudo convertendo as mesmas da medid
 
 Após, calcula-se a distância entre dois pontos utilizando-se do teorema de Pitágoras e, a partir dessa distância, se avalia qual o tipo de relacionamento que cada pessoa tem entre os demais. De acordo com esse tipo de relacionamento, cada coordenada é pintada de uma cor, sendo vermelho para distância íntima, amarelo para pessoal, azul para social e verde para pública. Cada coordenada possui também um label informando o tipo de distância do ponto mais próximo.
 
-### **Resultado Visual**
+### **Visualização do Funcionamento do Algoritmo**
 O resultado da análise, visualmente, ficou como segue:
 
 ##### Arquivo France - FR-01
@@ -34,6 +34,7 @@ O resultado da análise, visualmente, ficou como segue:
 ##### Arquivo China - CH-01
 ![Imgur](http://i.imgur.com/quTqzsR.gif)
 
+### **Relatório de Análise**
 Ao analisar dados de filmagens no Brasil, Turquia, França e China, chegou-se aos seguintes dados:
 XXX
 
