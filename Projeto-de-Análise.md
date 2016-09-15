@@ -47,4 +47,5 @@ Ao analisar os dados de filmagens no Brasil, Turquia, França e China, foi compa
 
 ##### Distância Social
 ![Imgur](http://i.imgur.com/ak0isWk.png)
-Percebeu-se, então, que no país x , as pessoas mantém a distância x com maior frequência
+
+A atividade tornou-se desafiadora e interessante em vários sentidos, à medida que se tornou necessário procurar conhecer estudos de comportamentos humanos assim como o conhecimento de Java 2D, sem contar os desafios de implementação encontrados ao longo do desenvolvimento.
