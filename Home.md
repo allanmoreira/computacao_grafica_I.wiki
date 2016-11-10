@@ -1,7 +1,7 @@
 # Computação Gráfica I 
 ![Imgur](http://i.imgur.com/XU2bZfU.jpg)
 
-Esta página tem como objetivo a divulgação dos projetos e trabalhos da cadeira de Computação Gráfica I, ministrada pela Prof. Dra. Soraia Raupp Musse, em 2016/2.
+Esta página tem como objetivo a divulgação do trabalho I da cadeira de Computação Gráfica I, ministrada pela Prof. Dra. Soraia Raupp Musse, em 2016/2.
 
 * **Trabalho I**
  * [Projeto de Análise](/allanmoreira/computacao_grafica_I/wiki/Projeto-de-Análise)
