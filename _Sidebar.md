@@ -1,5 +1,5 @@
 ## Trabalho I
-### [Projeto de Análise](/allanmoreira/computacao_grafica_I/wiki/Projeto-de-Análise)
+* ### [Projeto de Análise](/allanmoreira/computacao_grafica_I/wiki/Projeto-de-Análise)
 * [Projeto de rendering/animação](/allanmoreira/computacao_grafica_I/wiki/Projeto-de-Rendering--e-Animação)
 
 ## Trabalho II
