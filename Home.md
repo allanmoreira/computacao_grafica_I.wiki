@@ -3,8 +3,6 @@
 
 Esta página tem como objetivo a divulgação dos projetos e trabalhos da cadeira de Computação Gráfica I, ministrada pela Prof. Dra. Soraia Raupp Musse, em 2016/2.
 
-## Projetos
-
 * **Trabalho I**
  * [Projeto de Análise](/allanmoreira/computacao_grafica_I/wiki/Projeto-de-Análise)
  * [Projeto de rendering/animação](/allanmoreira/computacao_grafica_I/wiki/Projeto-de-Rendering--e-Animação)
